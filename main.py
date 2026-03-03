@@ -1,1 +1,1 @@
-text_3
+print('Hello, world')
